@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080f1e">
+  <title>CSS Toggle Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>CSS TOGGLE ANIMATION</h1>
+  </header>
+
+  <main class="demo-area">
+    <div class="options-widget">
+      <button class="toggle-button" id="toggleButton"
+        type="button" aria-expanded="true" aria-controls="optionsMenu">
+        <span id="toggleLabel">CLOSE OPTIONS</span>
+        <span class="arrow" aria-hidden="true"></span>
+      </button>
+
+      <nav class="options-menu is-open" id="optionsMenu" aria-label="User options">
+        <ul class="fold-list">
+          <li><a href="#profile" data-option="User Profile">User Profile</a></li>
+          <li><a href="#settings" data-option="Account Settings">Account Settings</a></li>
+          <li><a href="#premium" data-option="Premium Features">Premium Features</a></li>
+          <li><a href="#logout" data-option="System Logout">System Logout</a></li>
+        </ul>
+      </nav>
+      <p class="selection-message" id="selectionMessage" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
